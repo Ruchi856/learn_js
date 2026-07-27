@@ -107,5 +107,5 @@ console.table(): Outputs data as a table in the console
 https://www.taniarascia.com/es6-syntax-and-feature-overview/
 
 <hr>
-<a href="https://punitkatiyar.github.io/">Back To Home Page</a>
+<a href="https://github.com/Ruchi856">Back To Home Page</a>
 <hr>
